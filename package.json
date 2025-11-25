@@ -6,8 +6,8 @@
   "type": "module",
   "main": "electron/main.js",
   "scripts": {
-    "dev": "vite",
-    "build": "vite build",
+    "dev:web": "vite",
+    "build:web": "vite build",
     "predeploy": "npm run build:web",
     "deploy": "gh-pages -d dist",
     "lint": "eslint .",
